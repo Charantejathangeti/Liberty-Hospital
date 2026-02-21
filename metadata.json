@@ -1,0 +1,5 @@
+{
+  "name": "Liberty Heart Hospital HMS & HRMS",
+  "description": "A comprehensive Hospital and Human Resource Management System for Liberty Heart and Vascular Surgery Hospital, featuring role-based access control, patient management, doctor/nurse portals, pharmacy, billing, and full HR capabilities.",
+  "requestFramePermissions": []
+}
